@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 110" width="100%" height="110">
+  <defs>
+    <linearGradient id="ftrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <style>
+      .fMain { font: bold 16px 'Segoe UI', Arial, sans-serif; fill: #f8fafc; }
+      .fSub { font: 12px 'Segoe UI', Arial, sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+  <rect width="1100" height="110" rx="14" fill="url(#ftrGrad)" stroke="#334155" />
+  <text x="550" y="48" text-anchor="middle" class="fMain">Smart Life Planner — Built with Python, ReportLab, Pytest &amp; Bootstrap 5</text>
+  <text x="550" y="76" text-anchor="middle" class="fSub">Ali Abbas • aliabbas001472@gmail.com • All cost figures are planning estimates in PKR</text>
+</svg>

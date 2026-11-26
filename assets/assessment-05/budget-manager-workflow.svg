@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="100%" height="220">
+  <defs>
+    <linearGradient id="bmBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <style>
+      .t { font: bold 18px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+      .s { font: 12px 'Segoe UI', Arial, sans-serif; fill: #c7d2fe; }
+      .bh { font: bold 12.5px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+      .bb { font: 10.5px 'Segoe UI', Arial, sans-serif; fill: #e2e8f0; }
+    </style>
+  </defs>
+  <rect width="960" height="220" rx="16" fill="url(#bmBg)" />
+  <text x="32" y="34" class="t">Monthly Budget Manager — Categories, Expenses &amp; Analytics Flow</text>
+  <text x="32" y="54" class="s">Home &amp; Kitchen / Personal Finance presets → Custom categories → Expense CRUD → Savings &amp; Overspend PDF</text>
+
+  <rect x="32" y="76" width="190" height="114" rx="10" fill="#1e293b" stroke="#10b981" stroke-width="1.5" />
+  <text x="44" y="100" class="bh">1. Setup Budget</text>
+  <text x="44" y="122" class="bb">Month, budget type,</text>
+  <text x="44" y="138" class="bb">monthly available PKR</text>
+  <text x="44" y="154" class="bb">&amp; planned categories</text>
+
+  <polygon points="230,128 246,133 230,138" fill="#10b981" />
+
+  <rect x="253" y="76" width="205" height="114" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+  <text x="265" y="100" class="bh">2. Expense CRUD</text>
+  <text x="265" y="122" class="bb">Add, update, or delete</text>
+  <text x="265" y="138" class="bb">unique expense IDs;</text>
+  <text x="265" y="154" class="bb">auto-save budgets.json</text>
+
+  <polygon points="466,128 482,133 466,138" fill="#38bdf8" />
+
+  <rect x="489" y="76" width="215" height="114" rx="10" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+  <text x="501" y="100" class="bh">3. Savings &amp; Alerts</text>
+  <text x="501" y="122" class="bb">Counter &amp; defaultdict</text>
+  <text x="501" y="138" class="bb">Savings, savings % &amp;</text>
+  <text x="501" y="154" class="bb">cat / overall overspend</text>
+
+  <polygon points="712,128 728,133 712,138" fill="#f59e0b" />
+
+  <rect x="735" y="76" width="193" height="114" rx="10" fill="#1e293b" stroke="#ec4899" stroke-width="1.5" />
+  <text x="747" y="100" class="bh">4. PDF Export</text>
+  <text x="747" y="122" class="bb">ReportLab PDF in</text>
+  <text x="747" y="138" class="bb">reports/ with table</text>
+  <text x="747" y="154" class="bb">&amp; developer footer</text>
+</svg>

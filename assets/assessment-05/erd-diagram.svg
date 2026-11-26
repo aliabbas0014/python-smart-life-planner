@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="100%" height="350">
+  <defs>
+    <linearGradient id="eBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <style>
+      .t { font: bold 20px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+      .s { font: 12px 'Segoe UI', Arial, sans-serif; fill: #c7d2fe; }
+      .eh { font: bold 13px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+      .ef { font: 11px 'Consolas', monospace; fill: #e2e8f0; }
+      .rl { font: bold 11px 'Segoe UI', Arial, sans-serif; fill: #fbbf24; }
+    </style>
+  </defs>
+  <rect width="960" height="350" rx="16" fill="url(#eBg)" />
+  <text x="32" y="38" class="t">Entity-Relationship Diagram (ERD)</text>
+  <text x="32" y="58" class="s">Domain Entities for Pakistan Trip Planner, Monthly Budget Manager &amp; PDF Report History</text>
+
+  
+  <rect x="32" y="82" width="270" height="114" rx="10" fill="#1e293b" stroke="#6366f1" stroke-width="1.5" />
+  <rect x="32" y="82" width="270" height="28" rx="10" fill="#4f46e5" />
+  <text x="44" y="101" class="eh">Destination</text>
+  <text x="44" y="125" class="ef">PK name (str)</text>
+  <text x="44" y="143" class="ef">region, destination_type</text>
+  <text x="44" y="161" class="ef">transport, stay, food, misc rates</text>
+  <text x="44" y="179" class="ef">room_capacity, categories</text>
+
+  
+  <rect x="355" y="82" width="275" height="114" rx="10" fill="#1e293b" stroke="#06b6d4" stroke-width="1.5" />
+  <rect x="355" y="82" width="275" height="28" rx="10" fill="#0891b2" />
+  <text x="367" y="101" class="eh">TripPlan</text>
+  <text x="367" y="125" class="ef">FK destination_name → Destination</text>
+  <text x="367" y="143" class="ef">departure_city, budget, travellers</text>
+  <text x="367" y="161" class="ef">days, nights, travel_category</text>
+  <text x="367" y="179" class="ef">is_confirmed, cost_breakdown</text>
+
+  
+  <rect x="32" y="216" width="270" height="112" rx="10" fill="#1e293b" stroke="#10b981" stroke-width="1.5" />
+  <rect x="32" y="216" width="270" height="28" rx="10" fill="#059669" />
+  <text x="44" y="235" class="eh">Budget</text>
+  <text x="44" y="259" class="ef">PK month + budget_type</text>
+  <text x="44" y="277" class="ef">total_available (PKR)</text>
+  <text x="44" y="295" class="ef">planned_categories: dict[str, float]</text>
+  <text x="44" y="313" class="ef">expenses: list[Expense]</text>
+
+  
+  <rect x="355" y="216" width="275" height="112" rx="10" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+  <rect x="355" y="216" width="275" height="28" rx="10" fill="#d97706" />
+  <text x="367" y="235" class="eh">Expense</text>
+  <text x="367" y="259" class="ef">PK expense_id (unique str)</text>
+  <text x="367" y="277" class="ef">FK category → planned_categories</text>
+  <text x="367" y="295" class="ef">amount (PKR), date</text>
+  <text x="367" y="313" class="ef">description (str)</text>
+
+  
+  <rect x="685" y="146" width="243" height="114" rx="10" fill="#1e293b" stroke="#ec4899" stroke-width="1.5" />
+  <rect x="685" y="146" width="243" height="28" rx="10" fill="#db2777" />
+  <text x="697" y="165" class="eh">ReportRecord (deque)</text>
+  <text x="697" y="189" class="ef">filename, path (reports/*.pdf)</text>
+  <text x="697" y="207" class="ef">report_type (Trip | Budget)</text>
+  <text x="697" y="225" class="ef">created_at timestamp</text>
+  <text x="697" y="243" class="ef">developer_info footer</text>
+
+  <line x1="302" y1="138" x2="355" y2="138" stroke="#38bdf8" stroke-width="2" />
+  <text x="312" y="130" class="rl">1..N</text>
+  <line x1="302" y1="272" x2="355" y2="272" stroke="#fbbf24" stroke-width="2" />
+  <text x="312" y="264" class="rl">1..N</text>
+  <line x1="630" y1="145" x2="685" y2="188" stroke="#f472b6" stroke-width="2" />
+  <line x1="630" y1="272" x2="685" y2="225" stroke="#f472b6" stroke-width="2" />
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 230" width="100%" height="230">
+  <defs>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#132238" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <style>
+      .hTitle { font: bold 34px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+      .hSub { font: 16px 'Segoe UI', Arial, sans-serif; fill: #cbd5e1; }
+      .hTag { font: bold 13px 'Segoe UI', Arial, sans-serif; fill: #38bdf8; }
+      .glow { animation: glowPulse 3s ease-in-out infinite; }
+      @keyframes glowPulse {
+        0%, 100% { opacity: 0.7; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+  <rect width="1100" height="230" rx="16" fill="url(#hdrGrad)" />
+  <rect x="0" y="0" width="1100" height="6" rx="3" fill="url(#accentBar)" class="glow" />
+  <circle cx="960" cy="115" r="75" fill="#06b6d4" opacity="0.12" class="glow" />
+  <circle cx="1010" cy="85" r="45" fill="#10b981" opacity="0.15" />
+  <text x="48" y="64" class="hTag">PYTHON BOOTCAMP • ASSESSMENT 05</text>
+  <text x="48" y="112" class="hTitle">Smart Life Planner (PKR)</text>
+  <text x="48" y="146" class="hSub">Pakistan Trip Planner • Monthly Budget Manager • ReportLab PDFs • Web UI</text>
+  <text x="48" y="184" class="hSub">Developer: Ali Abbas (aliabbas0014)  |  Python 3.10+ • pytest • Bootstrap 5</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="100%" height="250">
+  <defs>
+    <linearGradient id="tBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <style>
+      .t { font: bold 20px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+      .s { font: 12px 'Segoe UI', Arial, sans-serif; fill: #a7f3d0; }
+      .ch { font: bold 13.5px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+      .cb { font: 11px 'Segoe UI', Arial, sans-serif; fill: #e2e8f0; }
+      .ok { font: bold 11.5px 'Segoe UI', Arial, sans-serif; fill: #34d399; }
+    </style>
+  </defs>
+  <rect width="960" height="250" rx="16" fill="url(#tBg)" />
+  <text x="32" y="38" class="t">Pytest Suite Summary (8 / 8 Passed)</text>
+  <text x="32" y="58" class="s">Automated verification of trip math, alternatives, edit cancellation, budget analytics, JSON &amp; PDFs</text>
+
+  <rect x="32" y="78" width="286" height="146" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+  <text x="46" y="104" class="ch">test_trip_planner.py</text>
+  <text x="252" y="104" class="ok">5 PASSED</text>
+  <text x="46" y="128" class="cb">• Ceiling room calculation</text>
+  <text x="46" y="146" class="cb">• 0 nights → PKR 0 accommodation</text>
+  <text x="46" y="164" class="cb">• Feasibility &amp; recalculated options</text>
+  <text x="46" y="182" class="cb">• Nights &gt; days &amp; cancel edit safety</text>
+
+  <rect x="337" y="78" width="286" height="146" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.5" />
+  <text x="351" y="104" class="ch">test_budget_manager.py</text>
+  <text x="557" y="104" class="ok">2 PASSED</text>
+  <text x="351" y="128" class="cb">• Planned vs. actual &amp; savings %</text>
+  <text x="351" y="146" class="cb">• Category &amp; overall overspending</text>
+  <text x="351" y="164" class="cb">• Expense update, delete &amp; duplicate</text>
+  <text x="351" y="182" class="cb">  expense ID error validation</text>
+
+  <rect x="642" y="78" width="286" height="146" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5" />
+  <text x="656" y="104" class="ch">test_persistence_and_pdf.py</text>
+  <text x="862" y="104" class="ok">1 PASSED</text>
+  <text x="656" y="128" class="cb">• Corrupted/empty JSON fallback</text>
+  <text x="656" y="146" class="cb">• Trip PDF output in reports/</text>
+  <text x="656" y="164" class="cb">• Budget PDF output in reports/</text>
+  <text x="656" y="182" class="cb">• Report history tracking (deque)</text>
+</svg>

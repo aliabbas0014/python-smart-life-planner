@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & build artifacts
+venv/
+.venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Pytest & coverage
+.pytest_cache/
+.coverage
+
+# Generated reports & runtime artifacts (keep reports/.gitkeep)
+reports/*.pdf
+!reports/.gitkeep

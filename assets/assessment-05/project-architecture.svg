@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="100%" height="360">
+  <defs>
+    <linearGradient id="aBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#172033" />
+    </linearGradient>
+    <style>
+      .t { font: bold 20px 'Segoe UI', Arial, sans-serif; fill: #f8fafc; }
+      .s { font: 12px 'Segoe UI', Arial, sans-serif; fill: #94a3b8; }
+      .h { font: bold 13px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+      .b { font: 11px 'Segoe UI', Arial, sans-serif; fill: #e2e8f0; }
+      .flow { animation: flowAnim 2.2s ease-in-out infinite; }
+      @keyframes flowAnim {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+  <rect width="960" height="360" rx="16" fill="url(#aBg)" />
+  <text x="32" y="38" class="t">Smart Life Planner — Modular Architecture</text>
+  <text x="32" y="58" class="s">Interactive CLI &amp; Single-File HTML/Bootstrap UI connected to Domain Services, JSON Stores &amp; ReportLab PDFs</text>
+
+  
+  <rect x="32" y="84" width="265" height="240" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+  <rect x="32" y="84" width="265" height="34" rx="12" fill="#0284c7" />
+  <text x="48" y="106" class="h">Interfaces (CLI &amp; Web)</text>
+  <rect x="48" y="132" width="233" height="78" rx="8" fill="#0f172a" stroke="#334155" />
+  <text x="60" y="154" class="h">main.py (Terminal Menu)</text>
+  <text x="60" y="174" class="b">Trip Planner, Budget Manager,</text>
+  <text x="60" y="190" class="b">PDF Reports &amp; Report History</text>
+  <rect x="48" y="224" width="233" height="82" rx="8" fill="#0f172a" stroke="#334155" />
+  <text x="60" y="246" class="h">smart_life_planner.html</text>
+  <text x="60" y="266" class="b">Bootstrap 5 + Vanilla JS,</text>
+  <text x="60" y="282" class="b">localStorage &amp; Print/PDF View</text>
+
+  <line x1="297" y1="170" x2="345" y2="170" stroke="#38bdf8" stroke-width="2.5" class="flow" />
+  <polygon points="345,164 357,170 345,176" fill="#38bdf8" />
+  <line x1="297" y1="265" x2="345" y2="265" stroke="#38bdf8" stroke-width="2.5" class="flow" />
+  <polygon points="345,259 357,265 345,271" fill="#38bdf8" />
+
+  
+  <rect x="357" y="84" width="280" height="240" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="1.5" />
+  <rect x="357" y="84" width="280" height="34" rx="12" fill="#059669" />
+  <text x="373" y="106" class="h">Models, Validators &amp; Services</text>
+  <rect x="373" y="132" width="248" height="78" rx="8" fill="#0f172a" stroke="#334155" />
+  <text x="385" y="154" class="h">Trip &amp; Optimization Engine</text>
+  <text x="385" y="174" class="b">Destination, TripPlan, Feasibility,</text>
+  <text x="385" y="190" class="b">TripOptimizer, TripPlanner</text>
+  <rect x="373" y="224" width="248" height="82" rx="8" fill="#0f172a" stroke="#334155" />
+  <text x="385" y="246" class="h">Budget &amp; Report Services</text>
+  <text x="385" y="266" class="b">Budget, Expense, MonthlyBudgetManager,</text>
+  <text x="385" y="282" class="b">ReportService, Validators &amp; Utils</text>
+
+  <line x1="637" y1="170" x2="685" y2="170" stroke="#f59e0b" stroke-width="2.5" class="flow" />
+  <polygon points="685,164 697,170 685,176" fill="#f59e0b" />
+  <line x1="637" y1="265" x2="685" y2="265" stroke="#ec4899" stroke-width="2.5" class="flow" />
+  <polygon points="685,259 697,265 685,271" fill="#ec4899" />
+
+  
+  <rect x="697" y="84" width="231" height="240" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5" />
+  <rect x="697" y="84" width="231" height="34" rx="12" fill="#d97706" />
+  <text x="713" y="106" class="h">Data &amp; PDF Outputs</text>
+  <rect x="713" y="132" width="199" height="78" rx="8" fill="#0f172a" stroke="#334155" />
+  <text x="725" y="154" class="h">config/ &amp; data/*.json</text>
+  <text x="725" y="174" class="b">developer.json, destinations.json,</text>
+  <text x="725" y="190" class="b">trips.json, budgets.json</text>
+  <rect x="713" y="224" width="199" height="82" rx="8" fill="#0f172a" stroke="#334155" />
+  <text x="725" y="246" class="h">pdf/ &amp; reports/*.pdf</text>
+  <text x="725" y="266" class="b">ReportLab Trip &amp; Budget PDFs</text>
+  <text x="725" y="282" class="b">+ deque Report History</text>
+</svg>

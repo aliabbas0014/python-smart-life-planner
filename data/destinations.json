@@ -1,0 +1,114 @@
+{
+  "disclaimer": "All prices below are rough estimates in PKR for planning purposes only and are not guaranteed market prices.",
+  "emergency_allowance_rate": 0.10,
+  "destinations": [
+    {
+      "name": "Murree",
+      "region": "Punjab",
+      "destination_type": "Mountains",
+      "transport_cost_per_person": 3500,
+      "accommodation_cost_per_room_night": 8000,
+      "food_cost_per_person_day": 2500,
+      "activities_misc_cost": 4000,
+      "room_capacity": 2,
+      "travel_categories": ["Budget", "Standard", "Premium"],
+      "accommodation_types": ["Hotel", "Guest House"]
+    },
+    {
+      "name": "Nathiagali",
+      "region": "KPK",
+      "destination_type": "Mountains",
+      "transport_cost_per_person": 4500,
+      "accommodation_cost_per_room_night": 10000,
+      "food_cost_per_person_day": 2800,
+      "activities_misc_cost": 4500,
+      "room_capacity": 2,
+      "travel_categories": ["Budget", "Standard", "Premium"],
+      "accommodation_types": ["Hotel", "Cottage"]
+    },
+    {
+      "name": "Swat",
+      "region": "KPK",
+      "destination_type": "Lakes & Nature",
+      "transport_cost_per_person": 7500,
+      "accommodation_cost_per_room_night": 9000,
+      "food_cost_per_person_day": 2600,
+      "activities_misc_cost": 6000,
+      "room_capacity": 3,
+      "travel_categories": ["Budget", "Standard", "Premium"],
+      "accommodation_types": ["Hotel", "Resort"]
+    },
+    {
+      "name": "Kalam",
+      "region": "KPK",
+      "destination_type": "Lakes & Nature",
+      "transport_cost_per_person": 9500,
+      "accommodation_cost_per_room_night": 9500,
+      "food_cost_per_person_day": 2800,
+      "activities_misc_cost": 7000,
+      "room_capacity": 3,
+      "travel_categories": ["Budget", "Standard", "Premium"],
+      "accommodation_types": ["Hotel", "Riverside Lodge"]
+    },
+    {
+      "name": "Hunza",
+      "region": "Gilgit-Baltistan",
+      "destination_type": "Mountains",
+      "transport_cost_per_person": 18000,
+      "accommodation_cost_per_room_night": 12000,
+      "food_cost_per_person_day": 3200,
+      "activities_misc_cost": 10000,
+      "room_capacity": 2,
+      "travel_categories": ["Standard", "Premium"],
+      "accommodation_types": ["Hotel", "Guest House", "Boutique Stay"]
+    },
+    {
+      "name": "Skardu",
+      "region": "Gilgit-Baltistan",
+      "destination_type": "Lakes & Nature",
+      "transport_cost_per_person": 22000,
+      "accommodation_cost_per_room_night": 13000,
+      "food_cost_per_person_day": 3500,
+      "activities_misc_cost": 12000,
+      "room_capacity": 2,
+      "travel_categories": ["Standard", "Premium"],
+      "accommodation_types": ["Hotel", "Resort"]
+    },
+    {
+      "name": "Naran",
+      "region": "KPK",
+      "destination_type": "Lakes & Nature",
+      "transport_cost_per_person": 8000,
+      "accommodation_cost_per_room_night": 8500,
+      "food_cost_per_person_day": 2700,
+      "activities_misc_cost": 6500,
+      "room_capacity": 3,
+      "travel_categories": ["Budget", "Standard", "Premium"],
+      "accommodation_types": ["Hotel", "Guest House"]
+    },
+    {
+      "name": "Lahore",
+      "region": "Punjab",
+      "destination_type": "Historical Places",
+      "transport_cost_per_person": 4000,
+      "accommodation_cost_per_room_night": 9000,
+      "food_cost_per_person_day": 3000,
+      "activities_misc_cost": 5000,
+      "room_capacity": 2,
+      "travel_categories": ["Budget", "Standard", "Premium"],
+      "accommodation_types": ["Hotel", "Boutique Hotel"]
+    },
+    {
+      "name": "Islamabad",
+      "region": "Islamabad Capital Territory",
+      "destination_type": "Historical Places",
+      "transport_cost_per_person": 4500,
+      "accommodation_cost_per_room_night": 11000,
+      "food_cost_per_person_day": 3200,
+      "activities_misc_cost": 5500,
+      "room_capacity": 2,
+      "travel_categories": ["Budget", "Standard", "Premium"],
+      "accommodation_types": ["Hotel", "Apartment"]
+    }
+  ]
+}
