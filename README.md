@@ -14,9 +14,6 @@
 <a href="https://github.com/aliabbas0014/python-smart-life-planner">
   <img src="./assets/svg-buttons/source-code.svg" alt="Source Code">
 </a>
-<a href="#project-documentation">
-  <img src="./assets/svg-buttons/explore-project.svg" alt="Explore Project">
-</a>
 <a href="https://aliabbas0014.github.io/python-smart-life-planner/smart_life_planner_pkr.html">
   <img src="./assets/svg-buttons/live-demo.svg" alt="Open Live Demo">
 </a>
